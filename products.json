@@ -1,0 +1,53 @@
+
+[
+
+    {
+        "id": 1,
+        "name" : "double beef burger",
+        "price" : "$200",
+        "image" : "burger.png"
+    },
+    {
+                "id": 2,
+        "name" : "Mozzarella",
+        "price" : "$300",
+        "image" : "pizza.png"
+    },
+    {
+                "id": 3,
+        "name" : "Grilled cheese",
+        "price" : "$200",
+        "image" : "sandwich.png"
+    },
+    {
+                "id": 4,
+        "name" : "Spring roll",
+        "price" : "$300",
+        "image" : "spring-roll.png"
+    },
+    {
+                "id": 5,
+        "name" : "chinese noodles",
+        "price" : "$200",
+        "image" : "spaghetti.png"
+    },
+    {
+                "id": 6,
+        "name" : "pastries",
+        "price" : "$150",
+        "image" : "pastries-4.jpg"
+    },
+    {
+                "id": 6,
+        "name" : "Hakka Noodles",
+        "price" : "$200",
+        "image" : "mm.png"
+    },
+    {
+                "id": 6,
+        "name" : "Four cheese",
+        "price" : "$150",
+        "image" : "pizzaa.jpg"
+    }
+
+]
